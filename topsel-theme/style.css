@@ -1,0 +1,302 @@
+/*
+Theme Name: Toposel Assignment Theme
+Author: Sanjay
+Version: 1.0
+*/
+section {
+    padding: 60px 20px;
+}
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Announcement Bar */
+.announcement-bar {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* Hero Section */
+
+/* Hero Section */
+/* HERO SECTION */
+.hero {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.15),
+        rgba(0,0,0,0.35)
+    );
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 80px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.hero-content p {
+    font-size: 45px;
+    margin-bottom: 22px;
+    opacity: 0.9;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    padding: 20px 124px;
+    font-weight: 1000;
+    border-radius: 40px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 34px;
+}
+
+.hero-btn:hover {
+    background: #000;
+    color: #fff;
+}
+/* Brand Logos */
+/* BRANDS */
+/* BRANDS SECTION */
+.brands {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.brand-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;   /* controls logo area */
+    height: 130px;   /* uniform height */
+}
+
+.brand-item img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+.brand-item img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+/* New Arrivals Section */
+.new-arrivals {
+    padding: 20px;
+}
+
+/* NEW ARRIVALS */
+.new-arrivals h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.products {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.product-card {
+    width: 48%;
+    margin-bottom: 25px;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+
+.product-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.product-card p {
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+.site-header {
+    padding: 18px 20px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+    background: #fff;
+}
+
+.site-logo {
+    max-height: 45px;
+}
+/* PRICE STYLING */
+.product-price {
+    margin-top: 5px;
+}
+
+.product-price del {
+    color: #888;
+    margin-right: 6px;
+    font-weight: 400;
+}
+
+.product-price ins {
+    color: #d10000;
+    text-decoration: none;
+}
+
+/* RATING */
+.product-rating {
+    margin-top: 5px;
+}
+
+.woocommerce .star-rating {
+    font-family: WooCommerce;
+    font-size: 16px;
+}
+.woocommerce-wrapper {
+    padding: 40px 20px;
+}
+/* HEADER */
+/* ================= HEADER ================= */
+
+.site-header {
+    background: #fff;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LEFT SIDE (menu + logo together) */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* controls spacing between ☰ and SHOP.CO */
+}
+
+.menu-icon {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.logo a {
+    font-size: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #000;
+    letter-spacing: 1px;
+}
+
+/* RIGHT SIDE ICONS */
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 18px;
+}
+
+.header-icons span {
+    font-size: 20px;
+    margin-left: 18px;
+    cursor: pointer;
+}
+/* ================= VIEW ALL BUTTON ================= */
+
+.view-all-wrapper {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.view-all-btn {
+    display: inline-block;
+    padding: 24px 195px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 40px;
+    transition: 0.3s ease;
+    font-size: 35px;
+}
+
+.view-all-btn:hover {
+    background: #222;
+}
+/* ===== MOBILE VERSION ===== */
+
+
+ 
+
+
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .products {
+        flex-direction: column;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+
+    .view-all-btn {
+        width: 75%;
+        display: block;
+        margin: 0 auto;
+    }
+}
